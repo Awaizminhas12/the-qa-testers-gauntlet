@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The QA Tester's Gauntlet - The Data Vault</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="sticky-header" id="main-header" data-testid="main-header">
+        <div class="container">
+            <h1 id="site-title" data-testid="site-title">The QA Tester's Gauntlet</h1>
+            <nav id="main-nav" data-testid="main-nav">
+                <a href="index.html" id="nav-dashboard" name="nav-dashboard" data-testid="nav-dashboard">Dashboard</a>
+                <a href="forms.html" id="nav-forms" name="nav-forms" data-testid="nav-forms">The Form Factory</a>
+                <a href="interactive.html" id="nav-interactive" name="nav-interactive" data-testid="nav-interactive">Dynamic Events</a>
+                <a href="data-vault.html" id="nav-data" name="nav-data" data-testid="nav-data">The Data Vault</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" id="pagination-section" data-testid="pagination-section">
+            <h2 id="pagination-heading" data-testid="pagination-heading">Test Case Pagination</h2>
+            <p id="pagination-description" data-testid="pagination-description">20 test cases displayed 5 at a time with metadata scraping challenges</p>
+
+            <div id="test-cases-container" name="test-cases-container" data-testid="test-cases-container" class="test-cases-container">
+                <ul id="test-cases-list" name="test-cases-list" data-testid="test-cases-list" class="test-cases-list"></ul>
+            </div>
+
+            <div class="pagination-controls">
+                <button id="prev-btn" name="prev-btn" data-testid="prev-btn" class="btn-pagination" disabled>Previous</button>
+                <span id="page-info" data-testid="page-info" class="page-info">Page <span id="current-page" data-testid="current-page">1</span> of <span id="total-pages" data-testid="total-pages">4</span></span>
+                <button id="next-btn" name="next-btn" data-testid="next-btn" class="btn-pagination">Next</button>
+            </div>
+        </section>
+
+        <section class="card" id="infinite-scroll-section" data-testid="infinite-scroll-section">
+            <h2 id="scroll-heading" data-testid="scroll-heading">Infinite Scroll Logs</h2>
+            <p id="scroll-description" data-testid="scroll-description">Scroll to the bottom to load more entries</p>
+
+            <div id="scroll-container" name="scroll-container" data-testid="scroll-container" class="scroll-container">
+                <div id="log-entries" name="log-entries" data-testid="log-entries" class="log-entries"></div>
+                <div id="loading-indicator" name="loading-indicator" data-testid="loading-indicator" class="loading-indicator hidden">Loading more entries...</div>
+            </div>
+        </section>
+
+        <section class="card" id="metadata-section" data-testid="metadata-section">
+            <h2 id="metadata-heading" data-testid="metadata-heading">Metadata Extraction Challenge</h2>
+            <p id="metadata-description" data-testid="metadata-description">Each item contains hidden data attributes for scraping practice</p>
+
+            <div id="metadata-container" name="metadata-container" data-testid="metadata-container" class="metadata-container">
+                <div class="metadata-item" id="meta-item-1" data-testid="meta-item-1" data-internal-id="INT-5X9K2" data-priority="high" data-category="security">
+                    <h4 id="meta-title-1" data-testid="meta-title-1">Security Audit Report</h4>
+                    <p id="meta-desc-1" data-testid="meta-desc-1">Comprehensive security assessment completed</p>
+                </div>
+                <div class="metadata-item" id="meta-item-2" data-testid="meta-item-2" data-internal-id="INT-7H3L9" data-priority="medium" data-category="performance">
+                    <h4 id="meta-title-2" data-testid="meta-title-2">Performance Metrics</h4>
+                    <p id="meta-desc-2" data-testid="meta-desc-2">Load time optimization analysis</p>
+                </div>
+                <div class="metadata-item" id="meta-item-3" data-testid="meta-item-3" data-internal-id="INT-2P8Q4" data-priority="low" data-category="documentation">
+                    <h4 id="meta-title-3" data-testid="meta-title-3">API Documentation</h4>
+                    <p id="meta-desc-3" data-testid="meta-desc-3">Updated endpoint specifications</p>
+                </div>
+                <div class="metadata-item" id="meta-item-4" data-testid="meta-item-4" data-internal-id="INT-9M6N1" data-priority="critical" data-category="bug">
+                    <h4 id="meta-title-4" data-testid="meta-title-4">Critical Bug Report</h4>
+                    <p id="meta-desc-4" data-testid="meta-desc-4">Memory leak identified in core module</p>
+                </div>
+                <div class="metadata-item" id="meta-item-5" data-testid="meta-item-5" data-internal-id="INT-4K1W7" data-priority="high" data-category="feature">
+                    <h4 id="meta-title-5" data-testid="meta-title-5">Feature Request</h4>
+                    <p id="meta-desc-5" data-testid="meta-desc-5">Dark mode implementation proposal</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="data-vault.js"></script>
+</body>
+</html>

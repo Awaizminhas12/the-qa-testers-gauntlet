@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The QA Tester's Gauntlet - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="sticky-header" id="main-header" data-testid="main-header">
+        <div class="container">
+            <h1 id="site-title" data-testid="site-title">The QA Tester's Gauntlet</h1>
+            <nav id="main-nav" data-testid="main-nav">
+                <a href="index.html" id="nav-dashboard" name="nav-dashboard" data-testid="nav-dashboard">Dashboard</a>
+                <a href="forms.html" id="nav-forms" name="nav-forms" data-testid="nav-forms">The Form Factory</a>
+                <a href="interactive.html" id="nav-interactive" name="nav-interactive" data-testid="nav-interactive">Dynamic Events</a>
+                <a href="data-vault.html" id="nav-data" name="nav-data" data-testid="nav-data">The Data Vault</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="welcome-section" id="welcome-section" data-testid="welcome-section">
+            <h2 id="welcome-heading" data-testid="welcome-heading">Welcome to The Dashboard</h2>
+            <p id="welcome-text" data-testid="welcome-text">Your comprehensive testing ground for automation and QA practice</p>
+        </section>
+
+        <section class="card" id="gallery-section" data-testid="gallery-section">
+            <h3 id="gallery-heading" data-testid="gallery-heading">The Hover Gallery</h3>
+            <div class="gallery-grid" id="gallery-grid" data-testid="gallery-grid">
+                <div class="gallery-card reveal-button" id="card-1" name="card-1" data-testid="card-1">
+                    <h4 id="card-title-1" data-testid="card-title-1">Report Alpha</h4>
+                    <button id="download-btn-1" name="download-btn-1" data-testid="download-btn-1" class="btn-download hidden">Download Report</button>
+                </div>
+                <div class="gallery-card reveal-button" id="card-2" name="card-2" data-testid="card-2">
+                    <h4 id="card-title-2" data-testid="card-title-2">Report Beta</h4>
+                    <button id="download-btn-2" name="download-btn-2" data-testid="download-btn-2" class="btn-download hidden">Download Report</button>
+                </div>
+                <div class="gallery-card reveal-button" id="card-3" name="card-3" data-testid="card-3">
+                    <h4 id="card-title-3" data-testid="card-title-3">Report Gamma</h4>
+                    <button id="download-btn-3" name="download-btn-3" data-testid="download-btn-3" class="btn-download hidden">Download Report</button>
+                </div>
+                <div class="gallery-card show-tooltip" id="card-4" name="card-4" data-testid="card-4">
+                    <h4 id="card-title-4" data-testid="card-title-4">Archive Delta</h4>
+                    <span class="tooltip" id="tooltip-4" data-testid="tooltip-4">ID: ARCH-4D3L7A</span>
+                </div>
+                <div class="gallery-card show-tooltip" id="card-5" name="card-5" data-testid="card-5">
+                    <h4 id="card-title-5" data-testid="card-title-5">Archive Epsilon</h4>
+                    <span class="tooltip" id="tooltip-5" data-testid="tooltip-5">ID: ARCH-3P51L0N</span>
+                </div>
+                <div class="gallery-card show-tooltip" id="card-6" name="card-6" data-testid="card-6">
+                    <h4 id="card-title-6" data-testid="card-title-6">Archive Zeta</h4>
+                    <span class="tooltip" id="tooltip-6" data-testid="tooltip-6">ID: ARCH-Z3T4X9</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" id="redirect-section" data-testid="redirect-section">
+            <h3 id="redirect-heading" data-testid="redirect-heading">Redirect Challenge</h3>
+            <p id="redirect-description" data-testid="redirect-description">Test your automation's ability to handle timed redirects</p>
+            <button id="login-btn" name="login-btn" data-testid="login-btn" class="btn-primary" onclick="handleLogin()">Login</button>
+            <div id="countdown-display" name="countdown-display" data-testid="countdown-display" class="countdown hidden"></div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
